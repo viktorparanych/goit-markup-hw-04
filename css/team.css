@@ -1,0 +1,61 @@
+
+.page-team {
+    padding: 120px 0;
+    background-color: #f4f4fd;
+}
+
+.our-team {
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 1.11;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: #2e2f42;
+    margin-bottom: 72px;
+}
+
+.team-list {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    /* якщо потрібен саме 32px — зміни й у calc() нижче на 32px * 3 */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.team-item {
+    width: calc((100% - (24px * 3)) / 4);
+    background-color: #ffffff;
+    border-radius: 0 0 4px 4px;
+}
+
+.team-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.team-card-container {
+    padding: 32px 16px;
+    text-align: center;
+}
+
+.team-name {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: #2e2f42;
+    margin-bottom: 8px;
+}
+
+.team-info {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: #434455;
+}
