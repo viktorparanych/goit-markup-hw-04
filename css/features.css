@@ -11,6 +11,17 @@
     width: calc((100% - (24px * 3)) / 4);
 }
 
+.features-icon-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 112px;
+    background-color: #f4f4fd;
+    border: 1px solid #8e8f99;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+
 .features-item-logo {
     font-weight: 500;
     font-size: 20px;
